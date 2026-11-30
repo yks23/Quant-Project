@@ -1,0 +1,45 @@
+{
+  "status": "complete",
+  "created_at_utc": "2026-11-29T04:47:07.064599+00:00",
+  "seconds": 0.06776285171508789,
+  "sample_status": "post-result exploratory diagnostic; not prespecified",
+  "amendment_sha256": "635227035d3f6f594e14bc7954fc627ba16c562c785744deafed4a67d42463c4",
+  "primary_manifest_sha256": "2d86dea589745dee06aba3882d20108b18a60786d013fb1298e954c62ebfc5b8",
+  "archive_sha256": "38c40f84bb0a7f269b5775d8a80b712cf81138593f5bfb1bae0e91aff3e2228b",
+  "primary_outputs_unchanged": true,
+  "primary_sufficient_statistics_sha256": "584da089a0386c09bd8c6b71ed8564b467ea93da023419eeab24eeb240462ec2",
+  "code_sha256": {
+    "continuation/mechanisms.py": "b55b0790f5fbb9d355643a675f01bfc89772492565f3d5a1404f4757d354c3fd",
+    "continuation/mechanism_diagnostics.py": "3c00c66669759a5e413fff481b3611a59977caca44536817b7363758f1c6fda6",
+    "continuation/tests_mechanism_diagnostics.py": "ca4f0425bf2986d5854e90497afdcd44961aee998680e0e2200ce93c08305956"
+  },
+  "output_sha256": {
+    "common_date_sort_diagnostics.csv": "0392eaa51f9c4bf761b2797d8e79067df1337074b1dd8677f7620d3f415da15d",
+    "moderation_coefficients.csv": "97f58a0dec3e68b772a991b5fcf518dc52c8a278321fdd44725cbfed1046a22e",
+    "moderation_covariance.csv": "c2fd3e844c1d0aca469f543b664486b48390f2bbeeb2ddf8af4f6f2e47811cf6",
+    "moderation_interactions.csv": "85de76dbbd5f3ee330f2db2fc5d9fe5957bcf59be669a43bc41d4cafe7048329"
+  },
+  "sufficient_statistics": {
+    "path": "data/processed/continuation/moderation_sufficient_statistics.npz",
+    "sha256": "0b24ea9403fae0ab0bfce887821c80086031ec74bbac3ebdd011e3d96e33bcc3",
+    "terms": [
+      "const",
+      "zREV",
+      "B_centered",
+      "zREV_x_B",
+      "R1",
+      "vol20",
+      "logcap",
+      "lograwprice",
+      "Amihud",
+      "market_R5",
+      "market_vol20",
+      "zREV_x_market_R5",
+      "zREV_x_market_vol20"
+    ],
+    "column_map": "M_t=[I_11,market_R5_t*e_zREV,market_vol20_t*e_zREV]; A13=M_t' A11 M_t; b13=M_t' b11"
+  },
+  "inference": "date equal weight WLS; date-score Bartlett HAC2; T/(T-1); approximate t(T-1); p missing below 20 dates",
+  "common_date_inference": "descriptive means only, no new p values",
+  "multiplicity": "Holm3 per period for three breadth interaction specifications; original Holm2 unchanged"
+}

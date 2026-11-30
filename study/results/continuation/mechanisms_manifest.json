@@ -1,0 +1,116 @@
+{
+  "status": "complete",
+  "created_at_utc": "2026-11-29T04:44:43.193889+00:00",
+  "seconds": 25.174005031585693,
+  "n_symbols": 5362,
+  "grid_dates": 475,
+  "boundary_valid_dates": 472,
+  "analysis_dates": 471,
+  "regression_dates": 471,
+  "periods": {
+    "development": [
+      "2015-04-01",
+      "2020-12-31"
+    ],
+    "validation_reused": [
+      "2021-01-01",
+      "2021-12-31"
+    ],
+    "reused_2022_2024": [
+      "2022-01-01",
+      "2024-12-31"
+    ]
+  },
+  "source_sha256": {
+    "close": "1bcb00fb0badaab88c7f45869f562048137039cc5d410c568653c386e19c239a",
+    "open": "9132416c65a3632534a17b3faf52cf2870d787e91a482df6a5c35e7886c07371",
+    "volume": "74fa55b20e3bf535646837c3cefd8087cc0d8c45c307becd460c3a6d36b18a1e",
+    "money": "e60abe141335e8815e0902188c792a0617f3272d2ed95ab5ae05de94566d6578",
+    "market_cap_ashare": "ff9b3ddd836314de54454d40e7c5af4198c7cfedbc7c95642aa27d7b55cd1178",
+    "close_dr": "a6248762a6b2d24f8e75843dc7c9440ee41d3e6b5548d8660fff292894f68cca"
+  },
+  "code_sha256": {
+    "continuation/mechanisms.py": "b55b0790f5fbb9d355643a675f01bfc89772492565f3d5a1404f4757d354c3fd",
+    "continuation/tests_mechanisms.py": "1a2c9bdbd980af66fc842704bda107e90d895c78b23784cd1f27f60e37691bbb"
+  },
+  "output_sha256": {
+    "sort_events.csv": "7df0ee64f0c7f3c198efc99a5f2c358f3d611e6d40b24ecfc409d980755b1805",
+    "sort_spread_events.csv": "cf453b8bd94786c683385efeae27975a733a122cb86c09d59c23e55eadf05b57",
+    "sort_cells.csv": "fc632d3a6be4fba4f06e1d6177dab974229574b4674deff367cba890c1daa7ba",
+    "sort_summary.csv": "3fae9ab1fb567cfc02aff522d6f96e497598d683edd3746f309fa1c20f2fd31f",
+    "sort_spread_summary.csv": "e656e2670d2140bc49c84a658db0768beb9641c8e3f6ac1545751e162363daed",
+    "breadth_coefficients.csv": "bc69933556dc619f9e55a42ee9896646154eff379bdfeb107e8dbcd9ac3d9c46",
+    "breadth_date_audit.csv": "9dd485b6831d6ea8e16c940b2616302d6ace3403f4824b76872f77087da467df",
+    "breadth_covariance.csv": "3ddb91f20a6bcc60008a1c9b707b547fab808655302b62b1228364602cefc90d",
+    "breadth_state_events.csv": "16096f3bb086066cf820099b771c1855883e5e3ac047f06a6b327a945314d92d",
+    "breadth_state_summary.csv": "d5776f2c19be5e2c3e1bc3e57a3dae00c1c8533a17b9de617f76a7dc86b1a135"
+  },
+  "labels": "simple t+1 open to t+6 open returns; not executable, no costs, not annualized",
+  "sample_status": "All dates reused; no new holdout. 2025 excluded.",
+  "inference": "date equal weight WLS; date-score Bartlett HAC2; T/(T-1); approximate t(T-1); p missing below 20 dates",
+  "multiplicity": "Holm3 per period and sort method; Holm2 for weak/market-control interaction per period",
+  "market_controls": "equal-weight log returns over the positive-price positive-volume finite-return breadth universe",
+  "standardization": "formed all-stock universe; 1%/99% winsorization and sample sd; before label availability",
+  "minimum_formed_stocks": 100,
+  "minimum_formed_stocks_per_sort_cell": 5,
+  "protocol_sha256": "853659297496eda94f4b5b5859521afaca130d356add4cc5c1c83998b7a01eb4",
+  "archive_sha256": "38c40f84bb0a7f269b5775d8a80b712cf81138593f5bfb1bae0e91aff3e2228b",
+  "sufficient_statistics": {
+    "path": "data/processed/continuation/breadth_sufficient_statistics.npz",
+    "sha256": "584da089a0386c09bd8c6b71ed8564b467ea93da023419eeab24eeb240462ec2",
+    "terms": [
+      "const",
+      "zREV",
+      "B_centered",
+      "zREV_x_B",
+      "R1",
+      "vol20",
+      "logcap",
+      "lograwprice",
+      "Amihud",
+      "market_R5",
+      "market_vol20"
+    ],
+    "definition": "per date: grams=X'X/n_observed, crossproducts=X'y/n_observed"
+  },
+  "python": "3.12.14",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "pyarrow": "26.0.0"
+  },
+  "git_commit": "2927f4382c6fa9cd05e31e1d7531725fc4ba3376",
+  "git_status": [
+    "?? docs/COURSE_REQUIREMENTS.md",
+    "?? study/CONTINUATION_PROTOCOL.md",
+    "?? study/continuation/README.md",
+    "?? study/continuation/grid.py",
+    "?? study/continuation/mechanisms.py",
+    "?? study/continuation/report.py",
+    "?? study/continuation/tests_grid.py",
+    "?? study/continuation/tests_mechanisms.py",
+    "?? study/continuation/tests_validation.py",
+    "?? study/continuation/verify.py",
+    "?? study/results/continuation/breadth_coefficients.csv",
+    "?? study/results/continuation/breadth_covariance.csv",
+    "?? study/results/continuation/breadth_date_audit.csv",
+    "?? study/results/continuation/breadth_state_events.csv",
+    "?? study/results/continuation/breadth_state_summary.csv",
+    "?? study/results/continuation/course_sources.json",
+    "?? study/results/continuation/grid_alpha.csv",
+    "?? study/results/continuation/grid_cost_decomposition.csv",
+    "?? study/results/continuation/grid_daily_returns.csv",
+    "?? study/results/continuation/grid_diagnostics.csv",
+    "?? study/results/continuation/grid_formations.csv",
+    "?? study/results/continuation/grid_manifest.json",
+    "?? study/results/continuation/grid_performance.csv",
+    "?? study/results/continuation/mechanisms_manifest.json",
+    "?? study/results/continuation/sort_cells.csv",
+    "?? study/results/continuation/sort_events.csv",
+    "?? study/results/continuation/sort_spread_events.csv",
+    "?? study/results/continuation/sort_spread_summary.csv",
+    "?? study/results/continuation/sort_summary.csv"
+  ]
+}

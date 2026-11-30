@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-29",
+  "builder_sha256": "7bf505dc2dc233929c309c1938d5c71dbc16dc8abb8ea897dde3d342604e88d3",
+  "input_sha256": {
+    "config/continuation_report_snapshot.json": "5e2dcd04a09bdfe3d989a2812d4551aa82b6226f0e6b8a8e682db90d2214f226",
+    "results/continuation/breadth_coefficients.csv": "bc69933556dc619f9e55a42ee9896646154eff379bdfeb107e8dbcd9ac3d9c46",
+    "results/continuation/common_date_sort_diagnostics.csv": "0392eaa51f9c4bf761b2797d8e79067df1337074b1dd8677f7620d3f415da15d",
+    "results/continuation/grid_alpha.csv": "1fe6c1db2e7726c2efba56c463fb6ba750e03675138038943a53d3038a13abd0",
+    "results/continuation/grid_cost_decomposition.csv": "ae6ba1f5a08d831905852e9c21030206d4d2410c07a374fd77eb47da35250611",
+    "results/continuation/grid_daily_returns.csv": "df9e0751d2ad435e79e0bb4c873109997c96266e3848c293b6b023421eff9f0f",
+    "results/continuation/grid_diagnostics.csv": "a02de892ed6f7ce4531c6784b14cd442161a573091502a59389000c4a1c60d07",
+    "results/continuation/grid_performance.csv": "62245aca843eac14bb1c59c6630ffd2b73cb2289e2fa286b3b478d346fa7a8b4",
+    "results/continuation/moderation_interactions.csv": "85de76dbbd5f3ee330f2db2fc5d9fe5957bcf59be669a43bc41d4cafe7048329",
+    "results/continuation/sort_spread_summary.csv": "e656e2670d2140bc49c84a658db0768beb9641c8e3f6ac1545751e162363daed",
+    "results/continuation/sort_summary.csv": "3fae9ab1fb567cfc02aff522d6f96e497598d683edd3746f309fa1c20f2fd31f",
+    "results/market_reference_returns.csv": "8f6c48097f7d583da49e5e75d53e9fe7dcd8d1f2774971c32553b4bc62dbe687"
+  },
+  "figures_sha256": {
+    "reports/continuation/figures/breadth_slopes.png": "3db4dfd403b0588c3790a89b47baeed34d598f1aa00fc743b36f1f99156b693f",
+    "reports/continuation/figures/matched_quintiles.png": "980919c213538946c9765287fe3ab9ff20afdd3e9f0d8e9251ff7ab45eb49608",
+    "reports/continuation/figures/net_curves.png": "17febbab46bf8cd7d415f91978c2da6461880aec0e4ed45ff40d564dbb92445b",
+    "reports/continuation/figures/quintiles.png": "7c270ee77968403be3d8b367940d15ed27515824972a1aba77047e63bec7833d",
+    "reports/continuation/figures/window_holding_grid.png": "103a2a2b1b22631bed1f82cf89c8f02b58fbc9c189b5c242520ed926fe4df443"
+  },
+  "output_sha256": {
+    "continuation_briefing.md": "551cff455fee37cf33ae864e9abfd6c44a2aff215baf0d9b603288da959e38ba",
+    "continuation_case_report.md": "cd79c66f3ce1172a3e4f5a526555bb6d1f8212295b5ae1bf1617d1218fbe5dea",
+    "continuation_case_report.pdf": "f96f2bee939ffc60f60b371076c69a332b0e49a5de989249a9e814c9d9cd7da0"
+  },
+  "scope": "Exploratory reused sample; native cash-account and event outputs are distinct; local FF-style proxies",
+  "new_diagnostics": "Explicitly post-initial-results; previous outputs preserved"
+}

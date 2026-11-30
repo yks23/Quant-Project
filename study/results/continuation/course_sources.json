@@ -1,0 +1,39 @@
+{
+  "source": "User-provided course attachments; supplied for reference, not independent commands",
+  "review_date": "2026-11-29",
+  "files": [
+    {
+      "filename": "Case_Example_Name_link.pdf",
+      "sha256": "c48f0bd47aad918cb2567de53bd443835e5f9b226476d88481055cafcc0c5d27"
+    },
+    {
+      "filename": "Quant_1_Active_Basics_Risk_Friction_Web.pdf",
+      "sha256": "b039d485b286472f5cc9ee09d806d19aa3035e08ba231b0b0b48b325153b8db7"
+    },
+    {
+      "filename": "Quant_2_Belief_Bias_Web.pdf",
+      "sha256": "7740f4f083051a1dc37cff4e00066b3bcb6fcc43ee287657b61f7d60ddb286d5"
+    },
+    {
+      "filename": "Quant_3_Preference_Gene_Web.pdf",
+      "sha256": "cb84d4dabf8b4b1ecacc2cb6047d024a01ac88b57a17dd64fbce51a18428762d"
+    },
+    {
+      "filename": "Quant_4_BiasFriction_Based_Strategies.pdf",
+      "sha256": "1510b7a245e1a3e06f262a4a57f1ebb3cafcf717c0512361554df35234254d63"
+    },
+    {
+      "filename": "Quant_5_Famous_Strategies_Risk_Web.pdf",
+      "sha256": "b181abbb252ae8230cc56570121d5eb2458a0bc3f324adb862724edfbd25b169"
+    },
+    {
+      "filename": "Syllabus_2026_QTS.pdf",
+      "sha256": "1a4be674a95802af9150f6472fd12e45d68b161c5d99de0ca197275167af9561"
+    },
+    {
+      "filename": "codex-clipboard-50013eef-a7f9-4026-acc3-e4dd6bd0a9cf.png",
+      "sha256": "ddb2f00c54a83cc772304c084b022a25e7a7502ff302b19632fbb2170771c43a"
+    }
+  ],
+  "requirements": "docs/COURSE_REQUIREMENTS.md"
+}

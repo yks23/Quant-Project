@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-29",
+  "purpose": "Bind reviewed case narrative to this complete exploration; do not regenerate automatically after evidence changes",
+  "input_sha256": {
+    "results/continuation/breadth_coefficients.csv": "bc69933556dc619f9e55a42ee9896646154eff379bdfeb107e8dbcd9ac3d9c46",
+    "results/continuation/breadth_covariance.csv": "3ddb91f20a6bcc60008a1c9b707b547fab808655302b62b1228364602cefc90d",
+    "results/continuation/breadth_date_audit.csv": "9dd485b6831d6ea8e16c940b2616302d6ace3403f4824b76872f77087da467df",
+    "results/continuation/breadth_state_events.csv": "16096f3bb086066cf820099b771c1855883e5e3ac047f06a6b327a945314d92d",
+    "results/continuation/breadth_state_summary.csv": "d5776f2c19be5e2c3e1bc3e57a3dae00c1c8533a17b9de617f76a7dc86b1a135",
+    "results/continuation/common_date_sort_diagnostics.csv": "0392eaa51f9c4bf761b2797d8e79067df1337074b1dd8677f7620d3f415da15d",
+    "results/continuation/grid_alpha.csv": "1fe6c1db2e7726c2efba56c463fb6ba750e03675138038943a53d3038a13abd0",
+    "results/continuation/grid_cost_decomposition.csv": "ae6ba1f5a08d831905852e9c21030206d4d2410c07a374fd77eb47da35250611",
+    "results/continuation/grid_daily_returns.csv": "df9e0751d2ad435e79e0bb4c873109997c96266e3848c293b6b023421eff9f0f",
+    "results/continuation/grid_diagnostics.csv": "a02de892ed6f7ce4531c6784b14cd442161a573091502a59389000c4a1c60d07",
+    "results/continuation/grid_formations.csv": "60e3e86bdcfa579ebc6e8f783b658d106cacd02e6cfa9a1580fa36cb28c6dcd2",
+    "results/continuation/grid_performance.csv": "62245aca843eac14bb1c59c6630ffd2b73cb2289e2fa286b3b478d346fa7a8b4",
+    "results/continuation/moderation_coefficients.csv": "97f58a0dec3e68b772a991b5fcf518dc52c8a278321fdd44725cbfed1046a22e",
+    "results/continuation/moderation_covariance.csv": "c2fd3e844c1d0aca469f543b664486b48390f2bbeeb2ddf8af4f6f2e47811cf6",
+    "results/continuation/moderation_interactions.csv": "85de76dbbd5f3ee330f2db2fc5d9fe5957bcf59be669a43bc41d4cafe7048329",
+    "results/continuation/sort_cells.csv": "fc632d3a6be4fba4f06e1d6177dab974229574b4674deff367cba890c1daa7ba",
+    "results/continuation/sort_events.csv": "7df0ee64f0c7f3c198efc99a5f2c358f3d611e6d40b24ecfc409d980755b1805",
+    "results/continuation/sort_spread_events.csv": "cf453b8bd94786c683385efeae27975a733a122cb86c09d59c23e55eadf05b57",
+    "results/continuation/sort_spread_summary.csv": "e656e2670d2140bc49c84a658db0768beb9641c8e3f6ac1545751e162363daed",
+    "results/continuation/sort_summary.csv": "3fae9ab1fb567cfc02aff522d6f96e497598d683edd3746f309fa1c20f2fd31f",
+    "results/continuation/grid_manifest.json": "30e8e961615f98153231e949512f55b0f27a8046a780d8c19282ddfa7479fad2",
+    "results/continuation/mechanisms_manifest.json": "2d86dea589745dee06aba3882d20108b18a60786d013fb1298e954c62ebfc5b8",
+    "results/continuation/diagnostics_manifest.json": "af920d97d0185f42eea7c400e764e42dae356f3195b6bdbde7a4f39e4d21327b",
+    "results/continuation/course_sources.json": "93fa5d375742ac22f02a16794d33d3bc9a1ab269de4621e1b8541d9fc3bf561e",
+    "CONTINUATION_PROTOCOL.md": "853659297496eda94f4b5b5859521afaca130d356add4cc5c1c83998b7a01eb4",
+    "CONTINUATION_DIAGNOSTICS.md": "635227035d3f6f594e14bc7954fc627ba16c562c785744deafed4a67d42463c4",
+    "results/market_reference_returns.csv": "8f6c48097f7d583da49e5e75d53e9fe7dcd8d1f2774971c32553b4bc62dbe687"
+  }
+}

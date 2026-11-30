@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "pdf_pages": 22,
+  "bookmarks": 21,
+  "full_quintile_rows_in_appendix": 105,
+  "minimum_extractable_characters_per_page": 265,
+  "embedded_font_descriptor_checks": 66,
+  "builder_and_input_hashes": "passed",
+  "output_hashes": "passed",
+  "manual_visual_review": "All 22 latest rendered pages reviewed in contact sheets; pages 6, 10, 15 inspected enlarged. No clipping or overlap observed.",
+  "numerical_review": "Separate agent checked hardcoded values and claims against all CSVs; main independent verification covers the calculation chain.",
+  "legacy_tests_passed": 27,
+  "new_method_and_validator_tests_passed": 33,
+  "pdf_sha256": "f96f2bee939ffc60f60b371076c69a332b0e49a5de989249a9e814c9d9cd7da0"
+}
