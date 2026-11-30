@@ -1,5 +1,7 @@
 # 研究交接：下跌路径、市场广度与短期反转
 
+> 后续 agent 先读 [2026-11-30 最新交接](HANDOFF_2026-11-30.md) 和 [新聊天记录](conversations/2026-11-29_30.md)。下文保留第一轮历史方案；后来经用户授权完成了四方向补充实验和 LaTeX 论文，不能把本页旧待办或旧范围限制当成当前状态。
+
 更新日期：2026-10-31。本文可直接交给组员或后续 coding agent。
 
 当前运行入口是[RUN.md](RUN.md)，最新结论入口是[整合报告](../study/reports/integrated_research_report.pdf)。

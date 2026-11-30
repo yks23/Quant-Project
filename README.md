@@ -4,6 +4,8 @@
 
 量化投资策略小组作业。使用公开日频行情，检验下跌集中度、市场广度与短期反转，并区分预测增量和成本后的收益。
 
+**2026-11-30 更新：** 已完成四个方向的补充研究及 [13 页论文初稿](writeup.pdf)（[LaTeX](writeup.tex)、[编译说明](WRITEUP.md)）。后续 agent 请先读 [最新交接](docs/HANDOFF_2026-11-30.md) 和 [本窗口聊天记录](docs/conversations/2026-11-29_30.md)。补充研究见 [报告](study/reports/continuation/continuation_case_report.pdf)、[源码入口](study/continuation/README.md)、[结果](study/results/continuation/)及[完整账户证据包](study/artifacts/README.md)。
+
 当前汇报为 **29页 Marp**：26页主讲、3页附录，覆盖 Motivation、公式、方法、数据导入、回测验证与结论。采用简洁数学讲义风格，不设页眉、来源脚注或正文文献编号；参考资料留在仓库说明中。
 
 ## 阅读入口
@@ -98,7 +100,7 @@ make verify
 
 主研究使用固定的F.I.R.E.公开行情包，字段、下载入口和实际摘要见[数据说明](study/data/README.md)。仓库只提交代码、聚合结果、图表、报告和Marp成品。
 
-原始行情、逐股分数、账户中间文件、虚拟环境、Node依赖和临时截图保留在本地并由`.gitignore`排除。数据可公开获取不等于获得再分发授权。
+原始行情、逐股分数、账户工作目录、虚拟环境、Node依赖和临时截图由`.gitignore`排除。本轮新增的342个聚合账户与两个回归充分统计量另存于[证据包](study/artifacts/README.md)，便于恢复与核查；原始个股行情不在包内。数据可公开获取不等于获得再分发授权。
 
 [展示核验记录](slides/qa/README.md)提供29页版面、30个分组Alpha单元格和原文件迁移检查；研究原始证据收据保存在`study/results/`。
 

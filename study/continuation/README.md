@@ -30,7 +30,7 @@ python -m continuation.report
 4. verify.py：独立重算关键统计、核查配置完整性、费用恒等式、旧版本对账、时间边界和来源摘要。完整核验需要上述运行生成的本地账户和充分统计量；仅有聚合CSV不能恢复全部成交。
 5. report.py：从结果表生成中文报告、图表与汇报提纲。报告绑定config/continuation_report_snapshot.json的27项输入，证据变动会拒绝构建；不能自动刷新摘要来绕过正文审阅。
 
-聚合结果在[results/continuation/](../results/continuation/)，报告在[reports/continuation/](../reports/continuation/)。逐股输入和账户明细只存在data/processed/continuation/，沿用Git忽略规则。
+聚合结果在[results/continuation/](../results/continuation/)，报告在[reports/continuation/](../reports/continuation/)。工作目录data/processed/continuation/沿用Git忽略规则；2026-11-30按用户要求，将342个聚合账户与两个回归充分统计量补存为[证据包](../artifacts/README.md)，可按原路径恢复。原始个股行情不包含在内。
 
 - [中文案例报告PDF](../reports/continuation/continuation_case_report.pdf)
 - [可编辑报告正文](../reports/continuation/continuation_case_report.md)

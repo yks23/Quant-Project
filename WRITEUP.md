@@ -21,7 +21,9 @@ bash scripts/build_writeup.sh
 
 ## 证据
 
-原结果在`study/results/`，后续结果在`study/results/continuation/`。本次同时保存后续实验的代码、方案、聚合结果与报告，原始行情和账户明细保持本地。
+原结果在`study/results/`，后续结果在`study/results/continuation/`。本次同时保存后续实验的代码、方案、聚合结果与报告；新增账户序列和回归充分统计量已补存[恢复证据包](study/artifacts/README.md)，原始行情保持本地。
 后续研究的完整复现见[研究入口](study/continuation/README.md)。
+
+本窗口的[聊天记录](docs/conversations/2026-11-29_30.md)、[最新交接](docs/HANDOFF_2026-11-30.md)和[论文核验收据](docs/qa/writeup_2026-11-30.json)均已入库。
 
 2026-11-30初稿尚未填写组员姓名或学号，可在`\author{}`中替换。不将事后网格中的最高收益配置视为独立验证的最优策略。

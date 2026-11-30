@@ -1,0 +1,9 @@
+{
+  "pages": 13,
+  "date": "2026-11-30",
+  "tex_sha256": "a20d5a063ce920722938cdd09874d83f661066c7439e69c82ef8722f5f1598e6",
+  "pdf_sha256": "16e1e3ddf5f49ef2951c20100da5d5370f9854b3f548adbcd564cc3ee41e2399",
+  "compile": "latexmk + XeLaTeX; zero warnings",
+  "review": "All 13 final rendered pages reviewed; Chinese text extraction verified",
+  "source": "Existing frozen and continuation aggregate results; no new experiments in this editing turn"
+}
